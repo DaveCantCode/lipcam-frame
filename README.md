@@ -90,6 +90,9 @@ changing anything if something is missing.
 
 After the install you never need Konsole or `sudo` again: everything is in the panel.
 
+Not sure it's working? The [installation guide](docs/INSTALL.md#part-4-first-run-and-what-you-should-see-at-each-step)
+shows **what you should see at each step**, from the installer's output to the panel's status lights.
+
 **Tip:** give the Frame a fixed IP address in your router ("DHCP reservation"), so the address
 in Baballonia never changes.
 
