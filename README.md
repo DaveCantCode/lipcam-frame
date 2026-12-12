@@ -28,7 +28,8 @@ Baballonia.
 
 ## What you need
 
-- A Steam Frame (SteamOS) on the same home network as your VRChat PC.
+- A Steam Frame (SteamOS) on the same home network as your VRChat PC. **No Steam Machine or Linux PC needed**
+  (one was only used as a test bench during development).
 - The VIVE facial tracker, plugged into the Frame. To charge while you play, use a USB-C
   female-to-female adapter, a data cable and a USB-C hub with PD pass-through plus a charger.
   To hold it in place, use a 3D-printed mount. See **[Hardware](docs/HARDWARE.md)**.
@@ -198,7 +199,7 @@ Start/Stop. Only use it on a network you trust, never on public or shared Wi-Fi.
 
 | Test | Result |
 |---|---|
-| USB 2, test bench (SteamOS x86_64) | 60 fps, full 640×480 frames, 10/10 clean starts, 300 s with 0 dropped frames |
+| USB 2, test bench (Steam Machine, SteamOS x86_64; not needed to use this) | 60 fps, full 640×480 frames, 10/10 clean starts, 300 s with 0 dropped frames |
 | Steam Frame (SteamOS, ARM64), USB 2 | streams; panel in SteamVR works; Baballonia on the PC receives the stream |
 | No-root install (`RUNAS=user`) on the Frame | works |
 

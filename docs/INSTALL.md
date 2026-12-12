@@ -8,6 +8,7 @@ From a box of parts to your mouth moving in VRChat. It takes about 20 minutes pl
 Facial tracker ─USB 2─► Steam Frame (lipcam-stream app) ─Wi-Fi, MJPEG─► PC: Baballonia ─► VRCFaceTracking ─OSC─► VRChat
 ```
 
+**You only need the Steam Frame, the tracker and your VRChat PC: no Steam Machine, no Linux PC.**
 The Frame does the camera work. Your **PC** does the actual face tracking (Baballonia), so the PC
 and the Frame must be on the **same home network**.
 
