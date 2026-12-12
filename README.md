@@ -222,8 +222,7 @@ the panel (and `journalctl -u lipcam-stream -n 50`).
 
 - **fellica** — the note.com article "DIY VIVE Facial Tracker on Steam Frame", which showed that
   320×480 YUY2 at 60 fps over USB 2 is possible by temporarily changing a few bytes via HTC's vendor
-  controls.
-  It also showed the hub wiring and the mounts used here.
+  controls, and showed the hub wiring and mounts used here.
   https://note.com/fellica_vrc/n/n372999b61d8a
 - **Kirisame Nanoha's Lip_Camera_IP_Server** (https://github.com/Kirisame-Nanoha/Lip_Camera_IP_Server)
   and its fork **OpenVision** by ZestyVrc (https://github.com/ZestyVrc/OpenVision, MIT license):
